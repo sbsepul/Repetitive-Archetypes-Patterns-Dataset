@@ -27,6 +27,8 @@ The dataset is composed of 82 different 3D models of painted ancient Peruvian ve
 
 In this repository, we transform the 2D image textures and provide the `convert.py` and `coco_to_yolo.py` scripts to convert the data in a COCO and YOLO standard format respectively to be used in the training of deep learning models. Also, with the `divide_dataset.py` script, you can divide the data in train and validation with crops considering the minimum area of the patterns.
 
+See the [roadmap and ways to contribute](ROADMAP.md) for reproducibility checks, viewer integration and upstream test cases.
+
 ## Download
 
 The data can be downloaded directly using the `download_data.sh` script. 
